@@ -1,6 +1,7 @@
 const mongoose = require("mongoose");
+require("dotenv").config();
 
-const connetDB = async () => {
+const connectDB = async () => {
     try{
         await mongoose.connect(process.env.MONGODB_URI);
         console.log("Connected to MongoDB");
@@ -9,4 +10,4 @@ const connetDB = async () => {
     }
 };
 
-module.exports = connetDB;
+module.exports = connectDB;
