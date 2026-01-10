@@ -2,6 +2,7 @@ const express = require('express');
 const connectDB = require('./config/db');
 const cors = require("cors");
 const {graphqlHTTP} = require("express-graphql");
+const schema = require("./schema/index");
 
 const app = express();
 connectDB();
